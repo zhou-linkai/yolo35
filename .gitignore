@@ -1,0 +1,12 @@
+﻿# Large artifacts
+*.tar.gz
+*.zip
+*.onnx
+*.pt
+
+# optional
+/build/
+/dist/
+/*.log
+.DS_Store
+Thumbs.db
